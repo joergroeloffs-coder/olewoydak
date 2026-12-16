@@ -158,5 +158,15 @@
     "revision": 3,
     "sequence": 3,
     "summary": "Freie Tage"
+  },
+  "2027-W02": {
+    "category": "UTHLANDE",
+    "date_from": "2027-01-08",
+    "date_to": "2027-01-15",
+    "file": "02KW2027.pdf",
+    "mtime": "2026-12-15 06:04",
+    "revision": 0,
+    "sequence": 0,
+    "summary": "Dienst auf UTHLANDE"
   }
 }
