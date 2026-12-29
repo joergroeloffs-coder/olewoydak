@@ -133,30 +133,30 @@
     "category": "Freie Tage",
     "date_from": "2026-12-30",
     "date_to": "2027-01-08",
-    "file": "01KW2027 4. Änderung.pdf",
-    "mtime": "2026-12-21 18:27",
-    "revision": 4,
-    "sequence": 4,
+    "file": "01KW2027 5. Änderung.pdf",
+    "mtime": "2026-12-29 17:42",
+    "revision": 5,
+    "sequence": 5,
     "summary": "Freie Tage"
   },
   "2027-W02": {
     "category": "UTHLANDE",
     "date_from": "2027-01-08",
     "date_to": "2027-01-15",
-    "file": "02KW2027 1. Änderung.pdf",
-    "mtime": "2026-12-21 18:29",
-    "revision": 1,
-    "sequence": 1,
+    "file": "02KW2027 2. Änderung.pdf",
+    "mtime": "2026-12-29 17:43",
+    "revision": 2,
+    "sequence": 2,
     "summary": "Dienst auf UTHLANDE"
   },
   "2027-W03": {
     "category": "UTHLANDE",
     "date_from": "2027-01-15",
     "date_to": "2027-01-22",
-    "file": "03KW2027.pdf",
-    "mtime": "2026-12-21 18:29",
-    "revision": 0,
-    "sequence": 0,
+    "file": "03KW2027 1.Änderung.pdf",
+    "mtime": "2026-12-29 17:44",
+    "revision": 1,
+    "sequence": 1,
     "summary": "Dienst auf UTHLANDE"
   }
 }
